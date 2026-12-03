@@ -119,3 +119,9 @@ Notes:
 - 404 on Amplify root domain: ensure the root page emits static content or enable SSR. The app includes a client-side redirect at `/`.
 - Next.js build error about `useSearchParams()` and Suspense: wrap the page in a `<Suspense>` boundary or mark the route as dynamic as implemented for `/login`.
 - CORS blocked: verify `CLIENT_URL`/`ALLOWED_ORIGINS` and redeploy the backend.
+
+### Code of Conduct
+This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you agree to uphold it.
+
+### License
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2025-2026 IFFA.
